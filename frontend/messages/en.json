@@ -1,0 +1,104 @@
+{
+  "common": {
+    "appName": "Clinic",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "doctors": "Doctors",
+    "about": "About Us",
+    "contact": "Contact",
+    "myAppointments": "My Appointments",
+    "dashboard": "Dashboard"
+  },
+  "auth": {
+    "loginTitle": "Login to your account",
+    "registerTitle": "Create a new account",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "password": "Password",
+    "phone": "Phone",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginError": "Invalid email or password",
+    "registerSuccess": "Account created successfully"
+  },
+  "home": {
+    "heroTitle": "Your healthcare starts here",
+    "heroSubtitle": "Book online appointments with our qualified specialists",
+    "bookNow": "Book Now",
+    "whyChooseUs": "Why Choose Us?",
+    "experienced": "Experienced Doctors",
+    "modern": "Modern Equipment",
+    "care": "Personalized Care"
+  },
+  "booking": {
+    "title": "Book an Appointment",
+    "selectDoctor": "Select Doctor",
+    "selectService": "Select Service",
+    "selectDate": "Select Date",
+    "selectTime": "Select Time",
+    "notes": "Notes (Optional)",
+    "confirmBooking": "Confirm Booking",
+    "bookingSuccess": "Booking successful!",
+    "bookingError": "Booking error. Please try again.",
+    "noSlotsAvailable": "No slots available for this date"
+  },
+  "appointments": {
+    "title": "My Appointments",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "cancelled": "Cancelled",
+    "noAppointments": "You have no appointments",
+    "appointmentDetails": "Appointment Details",
+    "doctor": "Doctor",
+    "service": "Service",
+    "date": "Date",
+    "time": "Time",
+    "status": "Status",
+    "cancelAppointment": "Cancel Appointment",
+    "confirmCancel": "Are you sure you want to cancel this appointment?"
+  },
+  "doctors": {
+    "title": "Our Doctors",
+    "specialization": "Specialization",
+    "experience": "Years of Experience",
+    "education": "Education",
+    "viewProfile": "View Profile",
+    "bookAppointment": "Book Appointment"
+  },
+  "services": {
+    "title": "Our Services",
+    "price": "Price",
+    "duration": "Duration",
+    "minutes": "minutes"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "appointments": "Appointments",
+    "doctors": "Doctors",
+    "services": "Services",
+    "patients": "Patients",
+    "addDoctor": "Add Doctor",
+    "addService": "Add Service",
+    "manageSchedule": "Manage Schedule",
+    "statistics": "Statistics"
+  }
+}

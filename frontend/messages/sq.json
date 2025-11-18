@@ -1,0 +1,104 @@
+{
+  "common": {
+    "appName": "Klinika",
+    "login": "Hyr",
+    "register": "Regjistrohu",
+    "logout": "Dil",
+    "submit": "Dërgo",
+    "cancel": "Anulo",
+    "save": "Ruaj",
+    "edit": "Ndrysho",
+    "delete": "Fshi",
+    "confirm": "Konfirmo",
+    "back": "Kthehu",
+    "next": "Vazhdo",
+    "loading": "Duke u ngarkuar...",
+    "error": "Gabim",
+    "success": "Sukses"
+  },
+  "nav": {
+    "home": "Ballina",
+    "services": "Shërbimet",
+    "doctors": "Mjekët",
+    "about": "Rreth Nesh",
+    "contact": "Kontakt",
+    "myAppointments": "Rezervimet e Mia",
+    "dashboard": "Paneli"
+  },
+  "auth": {
+    "loginTitle": "Hyr në llogarinë tuaj",
+    "registerTitle": "Krijo llogari të re",
+    "firstName": "Emri",
+    "lastName": "Mbiemri",
+    "email": "Email",
+    "password": "Fjalëkalimi",
+    "phone": "Telefoni",
+    "confirmPassword": "Konfirmo Fjalëkalimin",
+    "forgotPassword": "Harruat fjalëkalimin?",
+    "noAccount": "Nuk keni llogari?",
+    "hasAccount": "Keni llogari?",
+    "loginError": "Email ose fjalëkalim i gabuar",
+    "registerSuccess": "Llogaria u krijua me sukses"
+  },
+  "home": {
+    "heroTitle": "Kujdesi juaj shëndetësor fillon këtu",
+    "heroSubtitle": "Rezervoni online për vizita mjekësore me specialistët tanë të kualifikuar",
+    "bookNow": "Rezervo Tani",
+    "whyChooseUs": "Pse të zgjidhni ne?",
+    "experienced": "Mjekë të Përvojshëm",
+    "modern": "Pajisje Moderne",
+    "care": "Kujdes i Personalizuar"
+  },
+  "booking": {
+    "title": "Rezervo një Vizitë",
+    "selectDoctor": "Zgjidhni Mjekun",
+    "selectService": "Zgjidhni Shërbimin",
+    "selectDate": "Zgjidhni Datën",
+    "selectTime": "Zgjidhni Orën",
+    "notes": "Shënime (Opsionale)",
+    "confirmBooking": "Konfirmo Rezervimin",
+    "bookingSuccess": "Rezervimi u krye me sukses!",
+    "bookingError": "Gabim në rezervim. Ju lutem provoni përsëri.",
+    "noSlotsAvailable": "Nuk ka orare të disponueshme për këtë datë"
+  },
+  "appointments": {
+    "title": "Rezervimet e Mia",
+    "upcoming": "Të Ardhshme",
+    "past": "Të Kaluara",
+    "cancelled": "Të Anuluara",
+    "noAppointments": "Nuk keni rezervime",
+    "appointmentDetails": "Detajet e Rezervimit",
+    "doctor": "Mjeku",
+    "service": "Shërbimi",
+    "date": "Data",
+    "time": "Ora",
+    "status": "Statusi",
+    "cancelAppointment": "Anulo Rezervimin",
+    "confirmCancel": "Jeni të sigurt që dëshironi ta anuloni këtë rezervim?"
+  },
+  "doctors": {
+    "title": "Mjekët Tanë",
+    "specialization": "Specializimi",
+    "experience": "Vite Përvojë",
+    "education": "Edukimi",
+    "viewProfile": "Shiko Profilin",
+    "bookAppointment": "Rezervo Vizitë"
+  },
+  "services": {
+    "title": "Shërbimet Tona",
+    "price": "Çmimi",
+    "duration": "Kohëzgjatja",
+    "minutes": "minuta"
+  },
+  "admin": {
+    "dashboard": "Paneli i Administratorit",
+    "appointments": "Rezervimet",
+    "doctors": "Mjekët",
+    "services": "Shërbimet",
+    "patients": "Pacientët",
+    "addDoctor": "Shto Mjek",
+    "addService": "Shto Shërbim",
+    "manageSchedule": "Menaxho Orarin",
+    "statistics": "Statistikat"
+  }
+}

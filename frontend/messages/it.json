@@ -1,0 +1,104 @@
+{
+  "common": {
+    "appName": "Clinica",
+    "login": "Accedi",
+    "register": "Registrati",
+    "logout": "Esci",
+    "submit": "Invia",
+    "cancel": "Annulla",
+    "save": "Salva",
+    "edit": "Modifica",
+    "delete": "Elimina",
+    "confirm": "Conferma",
+    "back": "Indietro",
+    "next": "Avanti",
+    "loading": "Caricamento...",
+    "error": "Errore",
+    "success": "Successo"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Servizi",
+    "doctors": "Medici",
+    "about": "Chi Siamo",
+    "contact": "Contatto",
+    "myAppointments": "I Miei Appuntamenti",
+    "dashboard": "Dashboard"
+  },
+  "auth": {
+    "loginTitle": "Accedi al tuo account",
+    "registerTitle": "Crea un nuovo account",
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "email": "Email",
+    "password": "Password",
+    "phone": "Telefono",
+    "confirmPassword": "Conferma Password",
+    "forgotPassword": "Password dimenticata?",
+    "noAccount": "Non hai un account?",
+    "hasAccount": "Hai già un account?",
+    "loginError": "Email o password non validi",
+    "registerSuccess": "Account creato con successo"
+  },
+  "home": {
+    "heroTitle": "La tua salute inizia qui",
+    "heroSubtitle": "Prenota appuntamenti online con i nostri specialisti qualificati",
+    "bookNow": "Prenota Ora",
+    "whyChooseUs": "Perché Sceglierci?",
+    "experienced": "Medici Esperti",
+    "modern": "Attrezzature Moderne",
+    "care": "Cura Personalizzata"
+  },
+  "booking": {
+    "title": "Prenota un Appuntamento",
+    "selectDoctor": "Seleziona Medico",
+    "selectService": "Seleziona Servizio",
+    "selectDate": "Seleziona Data",
+    "selectTime": "Seleziona Ora",
+    "notes": "Note (Opzionale)",
+    "confirmBooking": "Conferma Prenotazione",
+    "bookingSuccess": "Prenotazione effettuata con successo!",
+    "bookingError": "Errore nella prenotazione. Riprova.",
+    "noSlotsAvailable": "Nessun orario disponibile per questa data"
+  },
+  "appointments": {
+    "title": "I Miei Appuntamenti",
+    "upcoming": "Prossimi",
+    "past": "Passati",
+    "cancelled": "Cancellati",
+    "noAppointments": "Non hai appuntamenti",
+    "appointmentDetails": "Dettagli Appuntamento",
+    "doctor": "Medico",
+    "service": "Servizio",
+    "date": "Data",
+    "time": "Ora",
+    "status": "Stato",
+    "cancelAppointment": "Cancella Appuntamento",
+    "confirmCancel": "Sei sicuro di voler cancellare questo appuntamento?"
+  },
+  "doctors": {
+    "title": "I Nostri Medici",
+    "specialization": "Specializzazione",
+    "experience": "Anni di Esperienza",
+    "education": "Istruzione",
+    "viewProfile": "Vedi Profilo",
+    "bookAppointment": "Prenota Appuntamento"
+  },
+  "services": {
+    "title": "I Nostri Servizi",
+    "price": "Prezzo",
+    "duration": "Durata",
+    "minutes": "minuti"
+  },
+  "admin": {
+    "dashboard": "Dashboard Amministratore",
+    "appointments": "Appuntamenti",
+    "doctors": "Medici",
+    "services": "Servizi",
+    "patients": "Pazienti",
+    "addDoctor": "Aggiungi Medico",
+    "addService": "Aggiungi Servizio",
+    "manageSchedule": "Gestisci Orario",
+    "statistics": "Statistiche"
+  }
+}
